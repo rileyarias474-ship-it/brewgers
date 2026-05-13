@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ── SEO ── -->
+  <title>Brew'gers — Burgers, Craft Beer &amp; Tri Tip in Valley Springs, CA</title>
+  <meta name="description" content="Brew'gers is Valley Springs' favorite burger bar &amp; grill. Hand-crafted burgers, fire-smoked tri tip, garlic fries, craft beer on tap, and a dog-friendly patio. Dine-in, takeout &amp; online ordering available.">
+  <meta name="keywords" content="Valley Springs restaurant, Calaveras County burgers, burgers near New Hogan Lake, craft beer Valley Springs, bar and grill Valley Springs CA">
+  <link rel="canonical" href="https://brewgers.net/">
+
+  <!-- ── Open Graph ── -->
+  <meta property="og:type"        content="restaurant">
+  <meta property="og:title"       content="Brew'gers — Burgers &amp; Craft Beer in Valley Springs, CA">
+  <meta property="og:description" content="Hand-crafted burgers, fire-smoked tri tip, garlic fries, and cold craft beer on tap. Dog-friendly patio. Order online via Toast.">
+  <meta property="og:image"       content="https://placehold.co/1200x630/2a1f1a/c8861a?text=Brew'gers">
+  <meta property="og:url"         content="https://brewgers.net/">
+  <meta property="og:site_name"   content="Brew'gers">
+  <!-- Twitter card -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Brew'gers — Burgers &amp; Craft Beer, Valley Springs CA">
+  <meta name="twitter:description" content="Hand-crafted burgers, smoked tri tip, craft beer. Dog-friendly patio. Order online.">
+
+  <!-- ── Schema.org Restaurant JSON-LD ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Brew'gers",
+    "image": "https://brewgers.net/images/hero.jpg",
+    "url": "https://brewgers.net",
+    "telephone": "+12097723322",
+    "priceRange": "$$",
+    "servesCuisine": ["American", "Burgers", "Bar & Grill"],
+    "hasMenu": "https://www.toasttab.com/local/order/brew-gers-10-nove-way",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "10 Nove Way",
+      "addressLocality": "Valley Springs",
+      "addressRegion": "CA",
+      "postalCode": "95252",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 38.1921,
+      "longitude": -120.8319
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Saturday","Sunday"], "opens": "11:00", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday"], "opens": "11:00", "closes": "20:30" }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.6",
+      "reviewCount": "200",
+      "bestRating": "5"
+    }
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,700;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'bg-dark':    '#2a1f1a',
+            'bg-mid':     '#3d2b1f',
+            'bg-brown':   '#5c3d2e',
+            'cream':      '#f5edd9',
+            'cream-dark': '#ede0c8',
+            'parchment':  '#d4b483',
+            'amber':      '#c8861a',
+            'amber-lt':   '#e6a030',
+            'rust':       '#b5451b',
+            'rust-lt':    '#d95f25',
+            'forest':     '#3a5c3a',
+            'forest-lt':  '#4a7045',
+            'charcoal':   '#1a1210',
+            'border-w':   '#d4b483',
+          },
+          fontFamily: {
+            display: ['Bebas Neue', 'sans-serif'],
+            serif:   ['Playfair Display', 'serif'],
+            body:    ['Space Grotesk', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --dark:    #2a1f1a;
+      --mid:     #3d2b1f;
+      --cream:   #f5edd9;
+      --cream-d: #ede0c8;
+      --amber:   #c8861a;
+      --rust:    #b5451b;
+      --forest:  #3a5c3a;
+      --border:  #d4b483;
+      --gray:    #8a7060;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-family: 'Space Grotesk', sans-serif; color: var(--dark); background: var(--cream); -webkit-font-smoothing: antialiased; }
+
+    /* Grain */
+    body::before {
+      content: '';
+      position: fixed; inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+      pointer-events: none; z-index: 9998; mix-blend-mode: multiply;
+    }
+
+    /* Nav */
+    .nav-link { font-size:.72rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--dark); text-decoration:none; transition:color .15s; }
+    .nav-link:hover { color: var(--rust); }
+
+    /* Buttons */
+    .btn { display:inline-block; font-size:.68rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; text-decoration:none; padding:.75rem 1.9rem; cursor:pointer; border:none; font-family:'Space Grotesk',sans-serif; transition:background .15s,color .15s,transform .12s; }
+    .btn:active { transform: translateY(1px); }
+    .btn-warm { background:var(--rust); color:var(--cream); }
+    .btn-warm:hover { background:#d95f25; }
+    .btn-amber { background:var(--amber); color:var(--dark); }
+    .btn-amber:hover { background:#e6a030; }
+    .btn-outline { background:transparent; color:var(--dark); border:2px solid var(--dark); }
+    .btn-outline:hover { background:var(--dark); color:var(--cream); }
+    .btn-outline-cream { background:transparent; color:var(--cream); border:2px solid var(--cream); }
+    .btn-outline-cream:hover { background:var(--cream); color:var(--dark); }
+
+    /* Cards */
+    .menu-card { cursor:pointer; }
+    .menu-card .card-img { transition:transform .38s cubic-bezier(.34,1.56,.64,1); }
+    .menu-card:hover .card-img { transform:scale(1.06); }
+
+    /* Icon btns */
+    .icon-btn { color:var(--dark); text-decoration:none; display:flex; align-items:center; justify-content:center; transition:color .15s; }
+    .icon-btn:hover { color: var(--rust); }
+
+    /* Newsletter */
+    .nl-input { flex:1; border:2px solid var(--border); border-right:none; padding:.75rem 1rem; font-size:.85rem; font-family:'Space Grotesk',sans-serif; background:transparent; color:var(--dark); outline:none; transition:border-color .15s; }
+    .nl-input:focus { border-color:var(--dark); }
+    .nl-input::placeholder { color:var(--border); }
+
+    /* Footer links */
+    .ft-link { font-size:.78rem; color:var(--border); text-decoration:none; display:block; margin-bottom:.5rem; transition:color .15s; }
+    .ft-link:hover { color:var(--cream); }
+
+    /* Menu tabs */
+    .tab-btn { font-size:.65rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; padding:.5rem 1.1rem; border:1.5px solid var(--border); background:transparent; cursor:pointer; color:var(--gray); transition:all .15s; font-family:'Space Grotesk',sans-serif; white-space:nowrap; }
+    .tab-btn:hover { border-color:var(--amber); color:var(--amber); }
+    .tab-btn.active { background:var(--dark); border-color:var(--dark); color:var(--cream); }
+    .tab-panel { display:none; }
+    .tab-panel.active { display:grid; }
+
+    /* Review card */
+    .review-slide { display:none; }
+    .review-slide.active { display:block; }
+
+    /* Hours today highlight */
+    .hours-today { background:rgba(200,134,26,.15); border-left:3px solid var(--amber); }
+
+    /* Open badge */
+    .open-badge { display:inline-flex; align-items:center; gap:6px; background:rgba(58,92,58,.2); border:1px solid #4a7045; color:#4a7045; padding:3px 10px; border-radius:2px; font-size:.62rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
+    .closed-badge { display:inline-flex; align-items:center; gap:6px; background:rgba(181,69,27,.15); border:1px solid var(--rust); color:var(--rust); padding:3px 10px; border-radius:2px; font-size:.62rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
+    .pulse { width:7px; height:7px; border-radius:50%; background:currentColor; animation:pulse 1.6s ease-in-out infinite; }
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.4;transform:scale(.7)} }
+
+    /* Amenity icons */
+    .amenity { display:flex; flex-direction:column; align-items:center; gap:8px; text-align:center; }
+    .amenity-icon { width:48px; height:48px; border-radius:50%; background:rgba(200,134,26,.12); border:1.5px solid rgba(200,134,26,.3); display:flex; align-items:center; justify-content:center; color:var(--amber); }
+
+    ::-webkit-scrollbar { width:3px; }
+    ::-webkit-scrollbar-thumb { background:var(--border); }
+
+    @media(max-width:768px) {
+      .hide-mobile { display:none !important; }
+      .hero-grid { grid-template-columns:1fr !important; text-align:center; }
+      .menu-grid  { grid-template-columns:repeat(2,1fr) !important; }
+      .story-grid { grid-template-columns:1fr !important; }
+      .feat-grid  { grid-template-columns:1fr !important; }
+      .footer-grid { grid-template-columns:1fr 1fr !important; gap:28px !important; }
+      .hero-text h1 { font-size:4.5rem !important; }
+      .tab-scroll { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       ANNOUNCEMENT BAR
+  ══════════════════════════════════════ -->
+  <div style="background:var(--dark); color:var(--cream); text-align:center; padding:10px 16px; font-size:.67rem; letter-spacing:.14em; font-weight:600; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">
+    10 Nove Way, Valley Springs, CA &nbsp;·&nbsp;
+    <a href="tel:+12097723322" style="color:var(--amber); text-decoration:none;">(209) 772-3322</a>
+    &nbsp;·&nbsp; Open Daily 11 AM
+    &nbsp;·&nbsp;
+    <a href="https://www.toasttab.com/local/order/brew-gers-10-nove-way" target="_blank" rel="noopener" style="color:var(--amber); text-decoration:none;">Order Online →</a>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       HEADER / NAV
+  ══════════════════════════════════════ -->
+  <header style="background:var(--cream); border-bottom:2px solid var(--border); position:sticky; top:0; z-index:100;">
+    <div style="max-width:1280px; margin:0 auto; padding:0 28px; display:flex; align-items:center; justify-content:space-between; height:68px;">
+      <a href="#" style="text-decoration:none; flex-shrink:0; display:flex; align-items:center; gap:12px;">
+        <img src="./brewgrs.jpeg" alt="Brew'gers logo" style="width:48px; height:48px; border-radius:50%; object-fit:cover; border:2px solid var(--border);">
+        <span style="font-family:'Bebas Neue',sans-serif; font-size:1.8rem; color:var(--dark); letter-spacing:.06em; line-height:1;">BREW'GERS</span>
+      </a>
+      <nav class="hide-mobile" style="display:flex; align-items:center; gap:32px;">
+        <a href="#menu"     class="nav-link">Menu</a>
+        <a href="#specials" class="nav-link">Specials</a>
+        <a href="#story"    class="nav-link">Our Story</a>
+        <a href="#reviews"  class="nav-link">Reviews</a>
+        <a href="#visit"    class="nav-link">Visit Us</a>
+      </nav>
+      <div style="display:flex; align-items:center; gap:14px;">
+        <a href="https://www.toasttab.com/local/order/brew-gers-10-nove-way" target="_blank" rel="noopener" class="btn btn-warm" style="padding:.55rem 1.4rem; font-size:.65rem;">Order Online</a>
+        <a href="tel:+12097723322" class="icon-btn hide-mobile" aria-label="Call us" title="(209) 772-3322">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.62a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.66-.66a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.93z"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <section style="background:linear-gradient(145deg,#3d2b1f 0%,#2a1f1a 60%,#1a120e 100%); overflow:hidden; position:relative; border-bottom:3px solid var(--amber);">
+    <div style="position:absolute; inset:0; background:radial-gradient(ellipse at 70% 50%,rgba(200,134,26,.12) 0%,transparent 65%); pointer-events:none;"></div>
+    <div class="hero-grid" style="max-width:1280px; margin:0 auto; padding:64px 28px 0; display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:flex-end; position:relative;">
+      <div class="hero-text" style="padding-bottom:72px;">
+        <div id="hero-status" style="display:inline-flex; align-items:center; gap:8px; background:rgba(200,134,26,.15); border:1px solid rgba(200,134,26,.4); color:var(--amber); font-size:.62rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; padding:5px 14px; margin-bottom:24px; font-family:'Space Grotesk',sans-serif;">
+          <span class="pulse" style="background:var(--amber);"></span>
+          Valley Springs, CA
+        </div>
+        <h1 style="font-family:'Bebas Neue',sans-serif; font-size:6rem; line-height:.9; color:var(--cream); letter-spacing:.02em; margin-bottom:8px;">
+          Burgers.<br>Brews.<br>
+          <span style="color:var(--amber);">Good Times.</span>
+        </h1>
+        <p style="font-size:.9rem; line-height:1.8; color:rgba(245,237,217,.65); max-width:380px; margin-bottom:36px; margin-top:20px;">
+          Hand-formed patties, fire-kissed tri tip, crispy garlic fries — and cold craft beer on tap. Right in the heart of Valley Springs since day one. Dog-friendly patio, sports on TV, happy hour daily 3–5 PM.
+        </p>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="https://www.toasttab.com/local/order/brew-gers-10-nove-way" target="_blank" rel="noopener" class="btn btn-amber">Order Online</a>
+          <a href="#menu" class="btn btn-outline-cream">See the Menu</a>
+        </div>
+        <!-- Ratings strip -->
+        <div style="display:flex; align-items:center; gap:20px; margin-top:32px; flex-wrap:wrap;">
+          <div style="display:flex; flex-direction:column; gap:2px;">
+            <div style="display:flex; gap:2px;">
+              <span style="color:var(--amber); font-size:.9rem;">★★★★★</span>
+            </div>
+            <p style="font-size:.62rem; color:rgba(245,237,217,.5); letter-spacing:.08em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">4.6 · Google (200+ reviews)</p>
+          </div>
+          <div style="width:1px; height:28px; background:rgba(212,180,131,.2);"></div>
+          <div style="display:flex; flex-direction:column; gap:2px;">
+            <div style="display:flex; gap:2px;">
+              <span style="color:var(--amber); font-size:.9rem;">★★★★★</span>
+            </div>
+            <p style="font-size:.62rem; color:rgba(245,237,217,.5); letter-spacing:.08em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">4.5 · Yelp (194+ reviews)</p>
+          </div>
+          <div style="width:1px; height:28px; background:rgba(212,180,131,.2);"></div>
+          <div style="display:flex; flex-direction:column; gap:2px;">
+            <p style="font-size:1rem; font-weight:700; color:var(--amber);">98%</p>
+            <p style="font-size:.62rem; color:rgba(245,237,217,.5); letter-spacing:.08em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">Recommend · Facebook</p>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex; justify-content:center; align-items:flex-end; position:relative;">
+        <div style="position:absolute; inset:0; background:radial-gradient(ellipse at center 80%,rgba(200,134,26,.25) 0%,transparent 65%);"></div>
+        <img src="./burger and fries.avif" alt="Brew'gers signature burger and fries"
+          style="width:100%; max-width:520px; height:480px; object-fit:cover; display:block; position:relative; filter:drop-shadow(0 28px 56px rgba(0,0,0,.5));"
+          onerror="this.src='https://placehold.co/520x480/3d2b1f/c8861a?text=Burger+%26+Fries'; this.onerror=null;">
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       HOURS & QUICK INFO BAR
+  ══════════════════════════════════════ -->
+  <section id="visit" style="background:var(--dark); border-bottom:2px solid rgba(212,180,131,.2); padding:48px 28px;">
+    <div style="max-width:1280px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr 1fr; gap:40px; align-items:start;">
+
+      <!-- Hours -->
+      <div>
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:20px;">
+          <h3 style="font-family:'Bebas Neue',sans-serif; font-size:1.6rem; color:var(--cream); letter-spacing:.06em;">Hours</h3>
+          <span id="open-badge"></span>
+        </div>
+        <table id="hours-table" style="width:100%; border-collapse:collapse;">
+          <tbody>
+            <tr data-day="1" style="border-bottom:1px solid rgba(212,180,131,.1);">
+              <td style="padding:6px 0; font-size:.8rem; color:var(--border); font-family:'Space Grotesk',sans-serif; width:44%;">Monday</td>
+              <td style="padding:6px 0; font-size:.8rem; color:var(--cream); font-family:'Space Grotesk',sans-serif;">11:00 AM – 8:00 PM</td>
+            </tr>
+            <tr data-day="2" style="border-bottom:1px solid rgba(212,180,131,.1);">
+              <td style="padding:6px 0; font-size:.8rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Tuesday</td>
+              <td style="padding:6px 0; font-size:.8rem; color:var(--cream); font-family:'Space Grotesk',sans-serif;">11:00 AM – 8:00 PM</td>
+            </tr>
+            <tr data-day="3" style="border-bottom:1px solid rgba(212,180,131,.1);">
+              <td style="padding:6px 0; font-size:.8rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Wednesday</td>
+              <td style="padding:6px 0; font-size:.8rem; color:var(--cream); font-family:'Space Grotesk',sans-serif;">11:00 AM – 8:00 PM</td>
+            </tr>
+            <tr data-day="4" style="border-bottom:1px solid rgba(212,180,131,.1);">
+              <td style="padding:6px 0; font-size:.8rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Thursday</td>
+              <td style="padding:6px 0; font-size:.8rem; color:var(--cream); font-family:'Space Grotesk',sans-serif;">11:00 AM – 8:00 PM</td>
+            </tr>
+            <tr data-day="5" style="border-bottom:1px solid rgba(212,180,131,.1);">
+              <td style="padding:6px 0; font-size:.8rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Friday</td>
+              <td style="padding:6px 0; font-size:.8rem; color:var(--cream); font-family:'Space Grotesk',sans-serif;">11:00 AM – 8:30 PM</td>
+            </tr>
+            <tr data-day="6" style="border-bottom:1px solid rgba(212,180,131,.1);">
+              <td style="padding:6px 0; font-size:.8rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Saturday</td>
+              <td style="padding:6px 0; font-size:.8rem; color:var(--cream); font-family:'Space Grotesk',sans-serif;">11:00 AM – 8:00 PM</td>
+            </tr>
+            <tr data-day="0">
+              <td style="padding:6px 0; font-size:.8rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Sunday</td>
+              <td style="padding:6px 0; font-size:.8rem; color:var(--cream); font-family:'Space Grotesk',sans-serif;">11:00 AM – 8:00 PM</td>
+            </tr>
+          </tbody>
+        </table>
+        <div style="margin-top:14px; padding:10px 14px; background:rgba(200,134,26,.1); border:1px solid rgba(200,134,26,.25); border-radius:2px;">
+          <p style="font-size:.7rem; color:var(--amber); font-weight:700; letter-spacing:.1em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif; margin-bottom:2px;">🍺 Happy Hour</p>
+          <p style="font-size:.78rem; color:rgba(245,237,217,.7); font-family:'Space Grotesk',sans-serif;">Daily · 3:00 PM – 5:00 PM</p>
+        </div>
+      </div>
+
+      <!-- Address & Contact -->
+      <div>
+        <h3 style="font-family:'Bebas Neue',sans-serif; font-size:1.6rem; color:var(--cream); letter-spacing:.06em; margin-bottom:20px;">Find Us</h3>
+        <a href="https://maps.google.com/?q=10+Nove+Way,+Valley+Springs,+CA+95252" target="_blank" rel="noopener"
+           style="display:block; text-decoration:none; margin-bottom:16px;">
+          <div style="background:rgba(212,180,131,.06); border:1px solid rgba(212,180,131,.15); padding:16px; transition:border-color .15s;">
+            <p style="font-size:.9rem; font-weight:600; color:var(--cream); font-family:'Space Grotesk',sans-serif; margin-bottom:4px;">10 Nove Way</p>
+            <p style="font-size:.85rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Valley Springs, CA 95252</p>
+            <p style="font-size:.68rem; color:var(--amber); letter-spacing:.08em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif; margin-top:8px;">Open in Google Maps →</p>
+          </div>
+        </a>
+        <a href="tel:+12097723322" style="display:flex; align-items:center; gap:10px; text-decoration:none; margin-bottom:12px; padding:12px 16px; background:rgba(212,180,131,.06); border:1px solid rgba(212,180,131,.15); transition:border-color .15s;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.62 19.79 19.79 0 01.01 2a2 2 0 012-1.98h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.66-.66a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.93z"/></svg>
+          <span style="font-size:.88rem; color:var(--cream); font-family:'Space Grotesk',sans-serif;">(209) 772-3322</span>
+        </a>
+        <p style="font-size:.72rem; color:rgba(212,180,131,.6); font-family:'Space Grotesk',sans-serif; line-height:1.6; padding:0 4px;">
+          Reservations recommended for large groups.<br>Street parking + private lot available.<br>Wheelchair accessible entrance, parking &amp; restrooms.
+        </p>
+      </div>
+
+      <!-- Amenities -->
+      <div>
+        <h3 style="font-family:'Bebas Neue',sans-serif; font-size:1.6rem; color:var(--cream); letter-spacing:.06em; margin-bottom:20px;">What We Offer</h3>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span style="color:var(--amber); font-size:1rem;">🍔</span>
+            <span style="font-size:.78rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Dine-In</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span style="color:var(--amber); font-size:1rem;">🥡</span>
+            <span style="font-size:.78rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Takeout</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span style="color:var(--amber); font-size:1rem;">🌿</span>
+            <span style="font-size:.78rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Outdoor Patio</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span style="color:var(--amber); font-size:1rem;">🐾</span>
+            <span style="font-size:.78rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Dog-Friendly</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span style="color:var(--amber); font-size:1rem;">🍺</span>
+            <span style="font-size:.78rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Craft Beer on Tap</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span style="color:var(--amber); font-size:1rem;">📺</span>
+            <span style="font-size:.78rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Sports TVs</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span style="color:var(--amber); font-size:1rem;">♿</span>
+            <span style="font-size:.78rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Accessible</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span style="color:var(--amber); font-size:1rem;">🥦</span>
+            <span style="font-size:.78rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Veggie Options</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span style="color:var(--amber); font-size:1rem;">📶</span>
+            <span style="font-size:.78rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Free Wi-Fi</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span style="color:var(--amber); font-size:1rem;">👨‍👩‍👧</span>
+            <span style="font-size:.78rem; color:var(--border); font-family:'Space Grotesk',sans-serif;">Family Friendly</span>
+          </div>
+        </div>
+        <div style="margin-top:20px;">
+          <a href="https://www.toasttab.com/local/order/brew-gers-10-nove-way" target="_blank" rel="noopener" class="btn btn-warm" style="width:100%; text-align:center; display:block; font-size:.65rem;">
+            Order Online via Toast
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       CONTAINER SCROLL ANIMATION
+  ══════════════════════════════════════ -->
+  <section id="scroll-showcase"
+    style="height:80rem; display:flex; align-items:center; justify-content:center; position:relative; padding:1.25rem; background:var(--cream-dark); overflow:hidden;">
+    <div id="scroll-perspective" style="width:100%; max-width:1280px; position:relative; perspective:1000px; padding:2.5rem 0 10rem;">
+      <div id="scroll-title" style="max-width:64rem; margin:0 auto; text-align:center; will-change:transform;">
+        <p style="font-size:.65rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gray); font-family:'Space Grotesk',sans-serif; margin-bottom:14px;">Fresh &amp; Hand-Crafted Daily</p>
+        <h2 style="font-family:'Bebas Neue',sans-serif; font-size:clamp(3rem,8vw,6rem); color:var(--dark); line-height:.92; margin-bottom:8px;">Every Bite</h2>
+        <h2 style="font-family:'Playfair Display',serif; font-style:italic; font-size:clamp(2.4rem,6vw,4.8rem); color:var(--amber); line-height:1; margin-bottom:0;">Tells a Story</h2>
+      </div>
+      <div id="scroll-card"
+        style="max-width:64rem; margin:-3rem auto 0; height:38rem; width:100%; border:4px solid #5c3d2e; padding:10px; background:#1a120e; border-radius:30px; box-shadow:0 0 0 0 #0000004d,0 9px 20px #0000004a,0 37px 37px #00000042,0 84px 50px #00000026,0 149px 60px #0000000a; will-change:transform; transform-origin:50% 0%;">
+        <div style="height:100%; width:100%; overflow:hidden; border-radius:20px; background:#1a120e; position:relative;">
+          <div style="position:absolute; inset:0; background:linear-gradient(to bottom,rgba(200,134,26,.08) 0%,transparent 40%); pointer-events:none; z-index:1;"></div>
+          <img src="./https___calaveras.wpenginepowered.com_wp-content_uploads_2019_04_Valley-Springs-Brewgers-Burger-and-Fries-I-Courtesy-of-Brewgers.avif"
+            alt="Brew'gers — Valley Springs burger and fries"
+            style="width:100%; height:100%; object-fit:cover; object-position:center; display:block;"
+            onerror="this.src='./burger and fries.avif'; this.onerror=function(){this.src='https://placehold.co/1200x700/1a120e/c8861a?text=Brew%27gers';this.onerror=null;};">
+          <div style="position:absolute; bottom:0; left:0; right:0; padding:28px 32px; background:linear-gradient(to top,rgba(26,18,14,.92) 0%,transparent 100%); z-index:2;">
+            <div style="display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+              <div>
+                <p style="font-size:.62rem; letter-spacing:.16em; text-transform:uppercase; color:var(--amber); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Fan Favorite</p>
+                <h3 style="font-family:'Bebas Neue',sans-serif; font-size:2.2rem; color:var(--cream); letter-spacing:.04em; line-height:1;">The Island Burger</h3>
+              </div>
+              <a href="#menu" class="btn btn-amber" style="font-size:.62rem; padding:.6rem 1.4rem; flex-shrink:0;">See Full Menu</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FULL MENU (tabbed)
+  ══════════════════════════════════════ -->
+  <section id="menu" style="background:var(--cream); padding:72px 28px;">
+    <div style="max-width:1280px; margin:0 auto;">
+
+      <div style="text-align:center; margin-bottom:40px;">
+        <p style="font-size:.65rem; letter-spacing:.16em; text-transform:uppercase; color:var(--gray); font-family:'Space Grotesk',sans-serif; margin-bottom:8px;">Calaveras County's Finest</p>
+        <h2 style="font-family:'Bebas Neue',sans-serif; font-size:2.8rem; letter-spacing:.05em; color:var(--dark); margin-bottom:8px;">Our Menu</h2>
+        <p style="font-size:.82rem; color:var(--gray); font-family:'Space Grotesk',sans-serif;">Veggie patty available on any burger. Ask about daily specials.</p>
+      </div>
+
+      <!-- Tab buttons -->
+      <div class="tab-scroll" style="display:flex; gap:8px; margin-bottom:36px; padding-bottom:4px;">
+        <button class="tab-btn active" onclick="switchTab('burgers', this)">Burgers</button>
+        <button class="tab-btn" onclick="switchTab('sandwiches', this)">Sandwiches</button>
+        <button class="tab-btn" onclick="switchTab('starters', this)">Starters &amp; Sides</button>
+        <button class="tab-btn" onclick="switchTab('salads', this)">Salads</button>
+        <button class="tab-btn" onclick="switchTab('entrees', this)">Entrées</button>
+        <button class="tab-btn" onclick="switchTab('desserts', this)">Desserts</button>
+        <button class="tab-btn" onclick="switchTab('kids', this)">Kids</button>
+        <button class="tab-btn" onclick="switchTab('drinks', this)">Drinks</button>
+      </div>
+
+      <!-- BURGERS -->
+      <div id="tab-burgers" class="tab-panel active" style="grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border);">
+        <div style="background:var(--cream); padding:20px 24px;">
+          <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:6px;">
+            <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif;">Classic Brew'ger Burger</h4>
+          </div>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Our signature hand-formed beef patty, lettuce, tomato, onion, pickle.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:6px;">
+            <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif;">Cheeseburger</h4>
+          </div>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Classic with American or cheddar cheese.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:6px;">
+            <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif;">BBQ Burger</h4>
+          </div>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Smoky BBQ sauce, bacon, cheddar, crispy onion strings.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px; position:relative;">
+          <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:6px;">
+            <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif;">Island Burger</h4>
+            <span style="font-size:.6rem; background:var(--amber); color:var(--dark); padding:2px 8px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif; flex-shrink:0; margin-left:8px;">Fan Fav</span>
+          </div>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Pineapple, teriyaki glaze, Swiss cheese, grilled onions. A true customer standout.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:6px;">
+            <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif;">Bleu Burger</h4>
+          </div>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Creamy blue cheese crumbles, arugula, bacon, red onion jam.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:6px;">
+            <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif;">Mushroom &amp; Swiss</h4>
+          </div>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Sautéed mushrooms, melted Swiss, garlic aioli.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:6px;">
+            <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif;">Ortega Burger</h4>
+          </div>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Fire-roasted green chile, pepper jack, cilantro lime aioli.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:6px;">
+            <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif;">Southwest Burger</h4>
+            <span style="font-size:.6rem; background:var(--rust); color:var(--cream); padding:2px 8px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif; flex-shrink:0; margin-left:8px;">Spicy</span>
+          </div>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Jalapeño, pepper jack, chipotle mayo, avocado.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:6px;">
+            <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif;">Western Burger</h4>
+          </div>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Jalapeño, bacon, cheddar, ranch dressing.</p>
+        </div>
+        <!-- Veggie note -->
+        <div style="background:rgba(58,92,58,.08); padding:16px 24px; border-top:2px solid rgba(58,92,58,.2); grid-column:span 3; display:flex; align-items:center; gap:10px;">
+          <span style="font-size:1rem;">🥦</span>
+          <p style="font-size:.78rem; color:var(--forest); font-family:'Space Grotesk',sans-serif; font-weight:600;">Veggie patty substitution available on any burger — just ask!</p>
+        </div>
+      </div>
+
+      <!-- SANDWICHES -->
+      <div id="tab-sandwiches" class="tab-panel" style="grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border);">
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">BBQ Tri Tip Sandwich</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Sliced smoked tri tip with house BBQ, crispy onion strings.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Tri Tip Au Jus</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Tender sliced tri tip with rich house-made au jus for dipping.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Pastrami Sandwich</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Piled-high pastrami, Swiss, whole-grain mustard, grilled.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Buffalo Chicken Sandwich</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Crispy chicken tossed in buffalo sauce, ranch, celery slaw.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Crispy Chicken Sandwich</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Hand-breaded chicken breast, lettuce, tomato, pickle, special sauce.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Turkey Club</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Sliced turkey, bacon, avocado, Swiss, lettuce, tomato, mayo on toasted sourdough.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">BLAT</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Bacon, lettuce, avocado &amp; tomato stacked high.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Po' Boy Shrimp</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Fried shrimp, remoulade, shredded cabbage, toasted hoagie roll.</p>
+        </div>
+      </div>
+
+      <!-- STARTERS & SIDES -->
+      <div id="tab-starters" class="tab-panel" style="grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border);">
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Garlic French Fries</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Crispy fries tossed in house garlic butter &amp; parsley. A crowd favorite.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Pesto Fries</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Fries drizzled with basil pesto &amp; Parmesan.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Sweet Potato Fries</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Crispy sweet potato fries, honey sriracha dipping sauce.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Basket of Tots</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Golden tots, perfectly crispy.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Miner Fries</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Loaded fries with cheese, bacon, sour cream &amp; jalapeños.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Garlic Bacon Cheese Fries</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Garlic fries loaded with crispy bacon &amp; melted cheese.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Onion Ring Basket</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Beer-battered onion rings, ranch dipping sauce.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Spicy Fried Green Beans</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Crispy green beans with a spicy dipping sauce.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Fried Brussels Sprouts</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Roasted &amp; fried Brussels sprouts, lemon aioli.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Tri Tip Nachos</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Loaded with smoked tri tip, cheese sauce, jalapeños, sour cream &amp; pico.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">
+            <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif;">Chili</h4>
+            <span style="font-size:.6rem; background:var(--amber); color:var(--dark); padding:2px 8px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">Must Try</span>
+          </div>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">House-made chili. Reviewers say it's "the best ever."</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Clam Chowder</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Creamy New England-style clam chowder.</p>
+        </div>
+      </div>
+
+      <!-- SALADS -->
+      <div id="tab-salads" class="tab-panel" style="grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border);">
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Asian Chicken Salad</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Grilled chicken, mandarin oranges, wonton strips, sesame ginger dressing.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">
+            <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif;">BBQ Tri Tip Salad</h4>
+            <span style="font-size:.6rem; background:var(--amber); color:var(--dark); padding:2px 8px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">Fan Fav</span>
+          </div>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Smoked tri tip, mixed greens, BBQ ranch, corn, avocado, crispy onions.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Caesar Salad</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Romaine, house Caesar dressing, Parmesan, croutons. Add chicken.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Cobb Salad</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Chicken, bacon, egg, avocado, blue cheese, tomato, ranch.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Steak Salad</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Sliced steak, mixed greens, blue cheese, red onion, balsamic.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Seasonal Salad</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Ask your server — rotates with the season.</p>
+        </div>
+      </div>
+
+      <!-- ENTRÉES -->
+      <div id="tab-entrees" class="tab-panel" style="grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border);">
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Fish &amp; Chips</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Beer-battered cod, described by regulars as "perfectly crunchy yet light." Served with fries &amp; tartar.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Cajun Penne Pasta</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Penne in a Cajun cream sauce with andouille sausage, peppers, onions.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Chicken Marsala</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Pan-seared chicken breast, Marsala wine, mushrooms, garlic mashed potatoes.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">New York Steak</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">USDA choice NY strip, garlic herb butter, choice of sides.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Ribeye Steak</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Bone-in ribeye, seasoned &amp; grilled to order, choice of sides.</p>
+        </div>
+      </div>
+
+      <!-- DESSERTS -->
+      <div id="tab-desserts" class="tab-panel" style="grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border);">
+        <div style="background:var(--cream); padding:20px 24px;">
+          <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">
+            <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif;">Lava Cake</h4>
+            <span style="font-size:.6rem; background:var(--rust); color:var(--cream); padding:2px 8px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">Guest Fav</span>
+          </div>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Warm chocolate lava cake, chocolate sauce &amp; a scoop of vanilla ice cream.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Cheesecake</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Classic New York-style cheesecake, seasonal fruit compote.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">
+            <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif;">Churro Donuts</h4>
+            <span style="font-size:.6rem; background:var(--amber); color:var(--dark); padding:2px 8px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">Guest Fav</span>
+          </div>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Cinnamon sugar churro donuts with vanilla ice cream for dipping.</p>
+        </div>
+      </div>
+
+      <!-- KIDS -->
+      <div id="tab-kids" class="tab-panel" style="grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border);">
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Kids Burger</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">A smaller, kid-friendly version of our classic. Served with fries.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Kids Chicken Strips</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Crispy chicken strips with ranch or ketchup, served with fries.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Kids Buttered Noodles</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Simple buttered pasta noodles.</p>
+        </div>
+      </div>
+
+      <!-- DRINKS -->
+      <div id="tab-drinks" class="tab-panel" style="grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border);">
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Craft Beer on Tap</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Rotating selection of local &amp; regional craft beers. Peanut Butter Porter &amp; Dust Bowl often on. Ask your server what's fresh.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Local Ciders</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Seasonal California ciders on tap and in bottles.</p>
+        </div>
+        <div style="background:var(--cream); padding:20px 24px;">
+          <h4 style="font-size:.95rem; font-weight:700; color:var(--dark); font-family:'Space Grotesk',sans-serif; margin-bottom:6px;">Soft Drinks &amp; Coffee</h4>
+          <p style="font-size:.78rem; color:var(--gray); font-family:'Space Grotesk',sans-serif; line-height:1.5;">Fountain drinks, iced tea, lemonade, coffee &amp; espresso drinks.</p>
+        </div>
+      </div>
+
+      <!-- Order CTA -->
+      <div style="text-align:center; margin-top:36px;">
+        <a href="https://www.toasttab.com/local/order/brew-gers-10-nove-way" target="_blank" rel="noopener" class="btn btn-warm">Order Online via Toast</a>
+        <p style="font-size:.7rem; color:var(--gray); margin-top:10px; font-family:'Space Grotesk',sans-serif; letter-spacing:.05em;">Prices subject to change — confirm with us at <a href="tel:+12097723322" style="color:var(--amber); text-decoration:none;">(209) 772-3322</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SPECIALS BANNER
+  ══════════════════════════════════════ -->
+  <section id="specials" style="background:var(--cream-dark); padding:80px 28px; border-top:2px solid var(--border);">
+    <div style="max-width:1280px; margin:0 auto;">
+      <div style="text-align:center; margin-bottom:52px;">
+        <p style="font-size:.65rem; letter-spacing:.16em; text-transform:uppercase; color:var(--gray); font-family:'Space Grotesk',sans-serif; margin-bottom:12px;">Updated Regularly</p>
+        <h2 style="font-family:'Bebas Neue',sans-serif; font-size:3.2rem; letter-spacing:.04em; color:var(--dark);">Specials &amp; Happy Hour</h2>
+      </div>
+      <div class="feat-grid" style="display:grid; grid-template-columns:repeat(3,1fr); gap:28px; margin-bottom:44px;">
+        <!-- Happy Hour -->
+        <div style="background:var(--dark); padding:36px 28px; border-radius:2px; border-top:4px solid var(--amber);">
+          <p style="font-size:.6rem; letter-spacing:.16em; text-transform:uppercase; color:var(--amber); font-family:'Space Grotesk',sans-serif; margin-bottom:10px;">Daily</p>
+          <h3 style="font-family:'Bebas Neue',sans-serif; font-size:2rem; color:var(--cream); letter-spacing:.04em; margin-bottom:12px;">Happy Hour</h3>
+          <p style="font-size:.85rem; color:var(--border); line-height:1.7; font-family:'Space Grotesk',sans-serif; margin-bottom:16px;">Every day from 3 PM to 5 PM. Drink specials and discounts on select bites — the perfect end to a long day.</p>
+          <p style="font-size:.78rem; color:var(--amber); font-family:'Space Grotesk',sans-serif; font-weight:600;">Mon – Sun · 3:00 PM – 5:00 PM</p>
+        </div>
+        <!-- $10 Burger Basket Day -->
+        <div style="background:var(--mid); padding:36px 28px; border-radius:2px; border-top:4px solid var(--rust);">
+          <p style="font-size:.6rem; letter-spacing:.16em; text-transform:uppercase; color:var(--rust); font-family:'Space Grotesk',sans-serif; margin-bottom:10px;">Periodic</p>
+          <h3 style="font-family:'Bebas Neue',sans-serif; font-size:2rem; color:var(--cream); letter-spacing:.04em; margin-bottom:12px;">$10 Burger Basket Day</h3>
+          <p style="font-size:.85rem; color:var(--border); line-height:1.7; font-family:'Space Grotesk',sans-serif; margin-bottom:16px;">When it runs, you can't beat it — a full burger basket for $10. Follow us on Facebook for dates &amp; details.</p>
+          <a href="https://www.facebook.com/p/Brewgers-100063766864389/" target="_blank" rel="noopener" style="font-size:.68rem; color:var(--amber); font-family:'Space Grotesk',sans-serif; font-weight:700; letter-spacing:.1em; text-transform:uppercase; text-decoration:none;">Follow on Facebook →</a>
+        </div>
+        <!-- Seasonal Specials -->
+        <div style="overflow:hidden; position:relative; border-radius:2px;">
+          <img src="./a tri tip.avif" alt="Seasonal special — smoked tri tip"
+            style="width:100%; height:100%; min-height:260px; object-fit:cover; display:block; filter:brightness(.55);"
+            onerror="this.src='https://placehold.co/400x340/3d2b1f/c8861a?text=Seasonal'; this.onerror=null;">
+          <div style="position:absolute; inset:0; padding:36px 28px; display:flex; flex-direction:column; justify-content:flex-end;">
+            <p style="font-size:.6rem; letter-spacing:.16em; text-transform:uppercase; color:var(--amber); font-family:'Space Grotesk',sans-serif; margin-bottom:10px;">Seasonal</p>
+            <h3 style="font-family:'Bebas Neue',sans-serif; font-size:2rem; color:var(--cream); letter-spacing:.04em; margin-bottom:10px;">Holiday &amp; Seasonal Specials</h3>
+            <p style="font-size:.82rem; color:rgba(245,237,217,.8); line-height:1.6; font-family:'Space Grotesk',sans-serif;">St. Patrick's Day corned beef &amp; cabbage, holiday menus, and more. Check Facebook for the latest.</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;">
+        <a href="https://www.facebook.com/p/Brewgers-100063766864389/" target="_blank" rel="noopener" class="btn btn-outline">Follow Us for Latest Specials</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       OUR STORY
+  ══════════════════════════════════════ -->
+  <section id="story" style="background:var(--dark); padding:96px 28px; border-top:3px solid var(--amber);">
+    <div class="story-grid" style="max-width:1280px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center;">
+      <div>
+        <p style="font-size:.65rem; letter-spacing:.16em; text-transform:uppercase; color:var(--amber); margin-bottom:16px; font-family:'Space Grotesk',sans-serif;">Valley Springs, CA · Calaveras County</p>
+        <h2 style="font-family:'Bebas Neue',sans-serif; font-size:4.2rem; color:var(--cream); line-height:.95; margin-bottom:24px; letter-spacing:.03em;">
+          Real Food.<br>Real People.<br>
+          <span style="font-family:'Playfair Display',serif; font-style:italic; font-size:3.2rem; color:var(--amber); letter-spacing:0;">Small-Town Warmth.</span>
+        </h2>
+        <p style="font-size:.9rem; line-height:1.85; color:rgba(245,237,217,.65); margin-bottom:20px; max-width:440px;">
+          Brew'gers started as a simple idea: make the best burger in the foothills and pair it with a cold local craft beer. Right in the heart of Valley Springs, we've become the kind of place where everyone knows your order and the staff feels like family.
+        </p>
+        <p style="font-size:.9rem; line-height:1.85; color:rgba(245,237,217,.5); margin-bottom:36px; max-width:440px;">
+          Our tri tip is smoked in-house. Our buns are baked fresh daily. And those beer taps? Always cold. Come for the burger, stay for the vibe — dog-friendly patio included.
+        </p>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="https://www.toasttab.com/local/order/brew-gers-10-nove-way" target="_blank" rel="noopener" class="btn btn-amber">Order Online</a>
+          <a href="https://www.facebook.com/p/Brewgers-100063766864389/" target="_blank" rel="noopener" class="btn btn-outline-cream">Find Us on Facebook</a>
+        </div>
+      </div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+        <div style="overflow:hidden;">
+          <img src="./brewgrs.jpeg" alt="Brew'gers Valley Springs sign"
+            style="width:100%; aspect-ratio:3/4; object-fit:cover; display:block; filter:sepia(20%) contrast(1.05);">
+        </div>
+        <div style="overflow:hidden; margin-top:40px;">
+          <img src="./a tri tip.avif" alt="House-smoked tri tip"
+            style="width:100%; aspect-ratio:3/4; object-fit:cover; display:block; filter:sepia(10%) contrast(1.1);"
+            onerror="this.src='https://placehold.co/260x340/3d2b1f/d4b483?text=Tri-Tip'; this.onerror=null;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       REVIEWS / TESTIMONIALS
+  ══════════════════════════════════════ -->
+  <section id="reviews" style="background:var(--cream); padding:80px 28px; border-top:2px solid var(--border);">
+    <div style="max-width:1280px; margin:0 auto;">
+      <div style="text-align:center; margin-bottom:52px;">
+        <p style="font-size:.65rem; letter-spacing:.16em; text-transform:uppercase; color:var(--gray); font-family:'Space Grotesk',sans-serif; margin-bottom:12px;">4.6 ★ on Google · 4.5 ★ on Yelp · 98% on Facebook</p>
+        <h2 style="font-family:'Bebas Neue',sans-serif; font-size:3.2rem; letter-spacing:.04em; color:var(--dark);">What People Say</h2>
+      </div>
+
+      <!-- Reviews grid -->
+      <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-bottom:40px;">
+
+        <div style="background:var(--cream-d); padding:28px 28px 24px; border-top:3px solid var(--amber); position:relative;">
+          <div style="color:var(--amber); font-size:1.1rem; margin-bottom:12px;">★★★★★</div>
+          <p style="font-size:.88rem; line-height:1.75; color:var(--dark); font-family:'Space Grotesk',sans-serif; font-style:italic; margin-bottom:16px;">"Best burger we've had in Valley Springs — staff was super friendly and service was quick."</p>
+          <p style="font-size:.7rem; font-weight:700; color:var(--gray); letter-spacing:.08em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">— Google Review</p>
+        </div>
+
+        <div style="background:var(--cream-d); padding:28px 28px 24px; border-top:3px solid var(--rust); position:relative;">
+          <div style="color:var(--amber); font-size:1.1rem; margin-bottom:12px;">★★★★★</div>
+          <p style="font-size:.88rem; line-height:1.75; color:var(--dark); font-family:'Space Grotesk',sans-serif; font-style:italic; margin-bottom:16px;">"Brewgers never disappoints. The food and service are always on point. Valley Springs is lucky to have this place."</p>
+          <p style="font-size:.7rem; font-weight:700; color:var(--gray); letter-spacing:.08em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">— Yelp Review</p>
+        </div>
+
+        <div style="background:var(--cream-d); padding:28px 28px 24px; border-top:3px solid var(--amber); position:relative;">
+          <div style="color:var(--amber); font-size:1.1rem; margin-bottom:12px;">★★★★★</div>
+          <p style="font-size:.88rem; line-height:1.75; color:var(--dark); font-family:'Space Grotesk',sans-serif; font-style:italic; margin-bottom:16px;">"Fast, friendly service, great beer selection, and a Tri Tip Au Jus sandwich worth the drive."</p>
+          <p style="font-size:.7rem; font-weight:700; color:var(--gray); letter-spacing:.08em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">— Tripadvisor</p>
+        </div>
+
+        <div style="background:var(--cream-d); padding:28px 28px 24px; border-top:3px solid var(--rust);">
+          <div style="color:var(--amber); font-size:1.1rem; margin-bottom:12px;">★★★★★</div>
+          <p style="font-size:.88rem; line-height:1.75; color:var(--dark); font-family:'Space Grotesk',sans-serif; font-style:italic; margin-bottom:16px;">"Excellent service, clean restrooms, food was fresh and hot. The chili is the best ever."</p>
+          <p style="font-size:.7rem; font-weight:700; color:var(--gray); letter-spacing:.08em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">— Google Review</p>
+        </div>
+
+        <div style="background:var(--cream-d); padding:28px 28px 24px; border-top:3px solid var(--amber);">
+          <div style="color:var(--amber); font-size:1.1rem; margin-bottom:12px;">★★★★★</div>
+          <p style="font-size:.88rem; line-height:1.75; color:var(--dark); font-family:'Space Grotesk',sans-serif; font-style:italic; margin-bottom:16px;">"A return-visit kind of place — generous helpings, garlic fries, and the Southwestern Burger is on point."</p>
+          <p style="font-size:.7rem; font-weight:700; color:var(--gray); letter-spacing:.08em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">— Yelp Review</p>
+        </div>
+
+        <div style="background:var(--dark); padding:28px 28px 24px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; gap:16px;">
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; width:100%;">
+            <div>
+              <p style="font-family:'Bebas Neue',sans-serif; font-size:2.4rem; color:var(--amber); line-height:1;">4.6</p>
+              <p style="font-size:.6rem; color:var(--border); letter-spacing:.1em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">Google</p>
+            </div>
+            <div>
+              <p style="font-family:'Bebas Neue',sans-serif; font-size:2.4rem; color:var(--amber); line-height:1;">4.5</p>
+              <p style="font-size:.6rem; color:var(--border); letter-spacing:.1em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">Yelp</p>
+            </div>
+            <div>
+              <p style="font-family:'Bebas Neue',sans-serif; font-size:2.4rem; color:var(--amber); line-height:1;">98%</p>
+              <p style="font-size:.6rem; color:var(--border); letter-spacing:.1em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">Recommend</p>
+            </div>
+            <div>
+              <p style="font-family:'Bebas Neue',sans-serif; font-size:2.4rem; color:var(--amber); line-height:1;">210+</p>
+              <p style="font-size:.6rem; color:var(--border); letter-spacing:.1em; text-transform:uppercase; font-family:'Space Grotesk',sans-serif;">Reviews</p>
+            </div>
+          </div>
+          <a href="https://www.yelp.com/biz/brew-gers-valley-springs" target="_blank" rel="noopener" style="font-size:.65rem; color:var(--amber); text-decoration:none; letter-spacing:.1em; text-transform:uppercase; font-weight:700; font-family:'Space Grotesk',sans-serif;">Leave a Review →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       NEWSLETTER / STAY IN TOUCH
+  ══════════════════════════════════════ -->
+  <section style="background:var(--cream-d); padding:88px 28px; border-top:2px solid var(--border); border-bottom:2px solid var(--border);">
+    <div style="max-width:520px; margin:0 auto; text-align:center;">
+      <div style="width:64px; height:64px; border-radius:50%; overflow:hidden; margin:0 auto 20px; border:3px solid var(--border);">
+        <img src="./brewgrs.jpeg" alt="Brew'gers" style="width:100%; height:100%; object-fit:cover;">
+      </div>
+      <p style="font-size:.65rem; letter-spacing:.16em; text-transform:uppercase; color:var(--gray); font-family:'Space Grotesk',sans-serif; margin-bottom:12px;">Stay Connected</p>
+      <h2 style="font-family:'Bebas Neue',sans-serif; font-size:3.2rem; letter-spacing:.04em; color:var(--dark); margin-bottom:14px;">Stay in Touch</h2>
+      <p style="font-size:.88rem; line-height:1.75; color:var(--gray); margin-bottom:36px;">
+        Weekly specials, events, and new menu items — straight to your inbox. No spam, just good food news from Valley Springs.
+      </p>
+      <div style="display:flex;">
+        <input type="email" class="nl-input" placeholder="Your email address" style="background:white;">
+        <button class="btn btn-warm" style="white-space:nowrap; flex-shrink:0; border:none; cursor:pointer;">Subscribe</button>
+      </div>
+      <p style="font-size:.65rem; color:var(--border); margin-top:12px; letter-spacing:.05em; font-family:'Space Grotesk',sans-serif;">No spam. Unsubscribe anytime.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer style="background:var(--dark);">
+    <div style="max-width:1280px; margin:0 auto; padding:72px 28px 0;">
+
+      <div class="footer-grid" style="display:grid; grid-template-columns:2fr 1fr 1fr 1fr 1fr; gap:56px; padding-bottom:64px; border-bottom:1px solid rgba(212,180,131,.15);">
+
+        <!-- Brand col -->
+        <div>
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+            <img src="./brewgrs.jpeg" alt="Brew'gers" style="width:44px; height:44px; border-radius:50%; object-fit:cover; border:2px solid var(--amber);">
+            <span style="font-family:'Bebas Neue',sans-serif; font-size:1.7rem; color:var(--cream); letter-spacing:.05em;">BREW'GERS</span>
+          </div>
+          <p style="font-size:.78rem; line-height:1.75; color:var(--border); max-width:240px; margin-bottom:16px;">
+            Valley Springs' favorite spot for hand-crafted burgers, smoked tri tip, and cold craft beer on tap.
+          </p>
+          <a href="https://maps.google.com/?q=10+Nove+Way,+Valley+Springs,+CA+95252" target="_blank" rel="noopener" style="font-size:.78rem; color:var(--border); text-decoration:none; display:block; margin-bottom:4px; transition:color .15s;" onmouseover="this.style.color='var(--cream)'" onmouseout="this.style.color='var(--border)'">
+            10 Nove Way, Valley Springs, CA 95252
+          </a>
+          <a href="tel:+12097723322" style="font-size:.78rem; color:var(--amber); text-decoration:none; display:block; margin-bottom:20px;">(209) 772-3322</a>
+          <!-- Socials -->
+          <div style="display:flex; gap:16px;">
+            <a href="https://www.facebook.com/p/Brewgers-100063766864389/" target="_blank" rel="noopener" style="color:var(--border); text-decoration:none; transition:color .15s;" onmouseover="this.style.color='var(--cream)'" onmouseout="this.style.color='var(--border)'" aria-label="Facebook">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://www.yelp.com/biz/brew-gers-valley-springs" target="_blank" rel="noopener" style="color:var(--border); text-decoration:none; transition:color .15s;" onmouseover="this.style.color='var(--cream)'" onmouseout="this.style.color='var(--border)'" aria-label="Yelp">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M20.16 12.73l-4.703 1.14c-.48.116-.864-.32-.7-.787l1.795-5.074c.164-.464.77-.534 1.04-.118l2.908 3.934c.27.366.127.794-.34.905zm-5.754 4.176l3.972 3.083c.4.31.35.913-.098 1.104l-3.496 1.487c-.447.19-.924-.138-.931-.624l-.085-5.032c-.007-.487.438-.795.638-.018zm-2.15-2.498c.135.472-.256.93-.74.89L6.68 14.94c-.484-.04-.722-.569-.43-.95l3.26-4.294c.29-.38.85-.28.994.16l1.704 4.056.005.012.003.007.04.098.1.3c.007.02.015.037.02.055zm.6-9.896l-.78 4.882c-.08.488-.633.71-.998.385L7.6 7.114c-.365-.326-.226-.916.232-1.054l4.28-1.325c.458-.14.864.215.746.68zm-6.61 7.31c-.353.343-.89.19-1.03-.24L3.94 7.96c-.14-.432.224-.875.674-.808l5.02.737c.45.066.62.617.3.952l-3.69 3.982z"/></svg>
+            </a>
+            <a href="https://maps.google.com/?q=10+Nove+Way,+Valley+Springs,+CA+95252" target="_blank" rel="noopener" style="color:var(--border); text-decoration:none; transition:color .15s;" onmouseover="this.style.color='var(--cream)'" onmouseout="this.style.color='var(--border)'" aria-label="Google Maps">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Menu -->
+        <div>
+          <h4 style="font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--cream); margin-bottom:18px; font-family:'Space Grotesk',sans-serif;">Menu</h4>
+          <a href="#menu" class="ft-link">Burgers</a>
+          <a href="#menu" class="ft-link">Sandwiches</a>
+          <a href="#menu" class="ft-link">Tri Tip</a>
+          <a href="#menu" class="ft-link">Starters &amp; Sides</a>
+          <a href="#menu" class="ft-link">Salads &amp; Entrées</a>
+          <a href="#menu" class="ft-link">Desserts</a>
+        </div>
+
+        <!-- Order -->
+        <div>
+          <h4 style="font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--cream); margin-bottom:18px; font-family:'Space Grotesk',sans-serif;">Order</h4>
+          <a href="https://www.toasttab.com/local/order/brew-gers-10-nove-way" target="_blank" rel="noopener" class="ft-link">Order Online (Toast)</a>
+          <a href="tel:+12097723322" class="ft-link">Call to Order</a>
+          <a href="#visit" class="ft-link">Dine-In</a>
+          <a href="#visit" class="ft-link">Catering &amp; Groups</a>
+        </div>
+
+        <!-- Info -->
+        <div>
+          <h4 style="font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--cream); margin-bottom:18px; font-family:'Space Grotesk',sans-serif;">Explore</h4>
+          <a href="#story" class="ft-link">Our Story</a>
+          <a href="#specials" class="ft-link">Specials</a>
+          <a href="#reviews" class="ft-link">Reviews</a>
+          <a href="https://www.facebook.com/p/Brewgers-100063766864389/" target="_blank" rel="noopener" class="ft-link">Facebook</a>
+          <a href="https://www.yelp.com/biz/brew-gers-valley-springs" target="_blank" rel="noopener" class="ft-link">Yelp</a>
+        </div>
+
+        <!-- Visit -->
+        <div>
+          <h4 style="font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--cream); margin-bottom:18px; font-family:'Space Grotesk',sans-serif;">Visit</h4>
+          <a href="https://maps.google.com/?q=10+Nove+Way,+Valley+Springs,+CA+95252" target="_blank" rel="noopener" class="ft-link">Directions</a>
+          <a href="tel:+12097723322" class="ft-link">(209) 772-3322</a>
+          <p style="font-size:.75rem; color:rgba(212,180,131,.5); margin-top:12px; line-height:1.7; font-family:'Space Grotesk',sans-serif;">
+            Mon – Thu, Sat – Sun<br>11 AM – 8 PM<br>
+            Friday<br>11 AM – 8:30 PM<br>
+            <span style="color:var(--amber); font-weight:600;">Happy Hour: 3–5 PM daily</span>
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Legal row -->
+      <div style="padding:22px 0; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+        <p style="font-size:.65rem; color:var(--border); letter-spacing:.06em; font-family:'Space Grotesk',sans-serif;">
+          © 2024 Brew'gers · 10 Nove Way, Valley Springs, CA 95252 · <a href="tel:+12097723322" style="color:var(--border); text-decoration:none;">(209) 772-3322</a>
+        </p>
+        <div style="display:flex; gap:24px;">
+          <a href="#" class="ft-link" style="margin-bottom:0; font-size:.65rem;">Privacy Policy</a>
+          <a href="#" class="ft-link" style="margin-bottom:0; font-size:.65rem;">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Giant wordmark -->
+    <div style="overflow:hidden; text-align:center; border-top:1px solid rgba(212,180,131,.08);">
+      <span style="font-family:'Bebas Neue',sans-serif; font-size:clamp(3.5rem,13vw,11rem); color:rgba(212,180,131,.1); letter-spacing:.06em; line-height:.85; display:block; padding:10px 0 0;">
+        BREW'GERS
+      </span>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════
+       JAVASCRIPT — Hours widget · Menu tabs · Scroll animation
+  ══════════════════════════════════════ -->
+  <script>
+  // ── Hours Widget ────────────────────────────────────────────────
+  (function () {
+    var now  = new Date();
+    var day  = now.getDay();   // 0=Sun, 1=Mon … 6=Sat
+    var hour = now.getHours();
+    var min  = now.getMinutes();
+    var mins = hour * 60 + min;
+
+    // close times in minutes since midnight
+    var closeTime = (day === 5) ? (20 * 60 + 30) : (20 * 60); // Fri = 20:30, else 20:00
+    var openTime  = 11 * 60;   // 11:00 AM
+    var isOpen    = mins >= openTime && mins < closeTime;
+
+    // highlight today's row
+    var rows = document.querySelectorAll('#hours-table tr[data-day]');
+    rows.forEach(function (row) {
+      if (parseInt(row.getAttribute('data-day')) === day) {
+        row.style.background    = 'rgba(200,134,26,.12)';
+        row.style.borderLeft    = '3px solid var(--amber)';
+        row.style.paddingLeft   = '6px';
+        var tds = row.querySelectorAll('td');
+        tds.forEach(function (td) { td.style.color = 'var(--cream)'; td.style.fontWeight = '600'; });
+      }
+    });
+
+    // open/closed badge in hours section
+    var badge = document.getElementById('open-badge');
+    if (badge) {
+      badge.innerHTML = isOpen
+        ? '<span class="open-badge"><span class="pulse"></span>Open Now</span>'
+        : '<span class="closed-badge"><span class="pulse" style="animation:none;opacity:.7;"></span>Closed</span>';
+    }
+
+    // hero status line
+    var heroStatus = document.getElementById('hero-status');
+    if (heroStatus && isOpen) {
+      heroStatus.innerHTML = '<span class="pulse" style="background:var(--amber);width:7px;height:7px;border-radius:50%;display:inline-block;animation:pulse 1.6s ease-in-out infinite;"></span> Open Now · Valley Springs, CA';
+    }
+  })();
+
+  // ── Menu Tabs ────────────────────────────────────────────────────
+  function switchTab(name, btn) {
+    // hide all panels
+    document.querySelectorAll('.tab-panel').forEach(function (p) { p.classList.remove('active'); });
+    // deactivate all buttons
+    document.querySelectorAll('.tab-btn').forEach(function (b) { b.classList.remove('active'); });
+    // show target
+    var panel = document.getElementById('tab-' + name);
+    if (panel) panel.classList.add('active');
+    if (btn)   btn.classList.add('active');
+  }
+
+  // ── Scroll Animation ─────────────────────────────────────────────
+  (function () {
+    var container = document.getElementById('scroll-showcase');
+    var card      = document.getElementById('scroll-card');
+    var title     = document.getElementById('scroll-title');
+    if (!container || !card || !title) return;
+
+    function lerp(a, b, t) { return a + t * (b - a); }
+    function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+
+    function tick() {
+      var rect     = container.getBoundingClientRect();
+      var winH     = window.innerHeight;
+      var contH    = container.offsetHeight;
+      var scrolled = winH - rect.top;
+      var progress = clamp(scrolled / contH, 0, 1);
+
+      var mobile     = window.innerWidth <= 768;
+      var scaleStart = mobile ? 0.7  : 1.05;
+      var scaleEnd   = mobile ? 0.9  : 1.0;
+
+      var rotate = lerp(20, 0,   progress);
+      var scale  = lerp(scaleStart, scaleEnd, progress);
+      var ty     = lerp(0, -100, progress);
+
+      card.style.transform  = 'rotateX(' + rotate + 'deg) scale(' + scale + ')';
+      title.style.transform = 'translateY(' + ty + 'px)';
+    }
+
+    window.addEventListener('scroll', tick, { passive: true });
+    window.addEventListener('resize', tick, { passive: true });
+    tick();
+  })();
+  </script>
+
+</body>
+</html>
